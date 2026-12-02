@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/santa-fe/acts",
+ "path": "argentina/santa-fe/acts",
+ "acts": 2,
+ "future_branch": "futuro",
+ "publisher": "Cámara de Diputadas y Diputados de la Provincia de Santa Fe",
+ "name": "Santa Fe",
+ "code": "AR-S",
+ "language": "es",
+ "coverage": "2 acts, 2 dated versions from 2025-09-11 to 2026-04-06; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2025-09-11",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Cámara de Diputadas y Diputados de la Provincia de Santa Fe.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
